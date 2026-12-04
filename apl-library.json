@@ -1,0 +1,20 @@
+{
+  "name": "datafusion",
+  "package": "datafusion",
+  "version": "1.0.0",
+  "title": "مكتبة datafusion — مكتبة datafusion للغة APL للغة APL",
+  "description": "مكتبة datafusion للغة APL. كلمات عربية للغة APL تلف حزمة datafusion.",
+  "entry": "datafusion_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datafusion"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datafusion"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datafusion"
+}
