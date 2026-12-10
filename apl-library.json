@@ -3,7 +3,7 @@
  "package": "datafusion",
  "version": "1.0.0",
  "title": "مكتبة datafusion للغة APL",
- "description": "مكتبة datafusion للغة APL. كلمات عربية للغة APL تلف حزمة datafusion.",
+ "description": "تنفيذ الاستعلامات على البيانات بأسماء عربية: المخطط المنطقي وتقسيمه الفيزيائي.",
  "entry": "datafusion_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
